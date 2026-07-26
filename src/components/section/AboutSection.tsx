@@ -1,58 +1,12 @@
 import heroImage from "@/assets/image.png";
 import { Button } from "@/components/ui/button";
-
 import {
   InstagramLogoIcon,
   LinkedInLogoIcon,
   TwitterLogoIcon,
 } from "@radix-ui/react-icons";
-
-import {
-  ArrowRight,
-  Circle,
-  Download,
-  Layers,
-  Mail,
-  MapPin,
-  Phone,
-  User,
-  type LucideIcon,
-} from "lucide-react";
-
-const INFO = [
-  {
-    icon: User,
-    title: "Name",
-    value: "Gunawan",
-  },
-  {
-    icon: Mail,
-    title: "Email",
-    value: "gunawan.rct@gmail.com",
-    highlight: true,
-  },
-  {
-    icon: Phone,
-    title: "Phone",
-    value: "+62 812 3456 7890",
-  },
-  {
-    icon: MapPin,
-    title: "Location",
-    value: "Jakarta, Indonesia",
-  },
-  {
-    icon: Layers,
-    title: "Specialty",
-    value: "React • Vue • Tailwind CSS",
-  },
-  {
-    icon: Circle,
-    title: "Availability",
-    value: "Open To Work",
-    success: true,
-  },
-];
+import { ArrowRight, Download, Mail, type LucideIcon } from "lucide-react";
+import { ABOUT } from "@/data/about";
 
 const SOCIALS = [
   {
@@ -162,7 +116,7 @@ export function AboutSection() {
             </div>
             {/* INFO */}
             <div className="grid gap-4 sm:grid-cols-2">
-              {INFO.map((item) => (
+              {ABOUT.map((item) => (
                 <AboutInfoCard key={item.title} {...item} />
               ))}
             </div>

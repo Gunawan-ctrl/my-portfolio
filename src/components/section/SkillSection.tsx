@@ -1,15 +1,47 @@
+import { SectionLabel } from "@/components/shared/SectionLabel";
+import { SKILLS, FAMILIAR_SKILLS } from "@/data/skill";
+import { Button } from "@/components/ui/button";
+
 export function SkillsSection() {
   return (
-    <section className="max-w-7xl mx-auto flex flex-col justify-center min-h-[40vh]">
-      <div className="max-w-3xl space-y-6">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-none">
-          Skills
-        </h2>
-        <p className="text-xl text-muted-foreground">
-          Here are some of the skills I have acquired and mastered over the
-          years.
-        </p>
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+    <section id="skills" className="section bg-background-secondary py-8">
+      <div className="container-page">
+        <SectionLabel
+          title="My Expertise"
+          subtitle="Skills &"
+          subtitle2="Technologies"
+          className="pb-8"
+        />
+        <div className="grid gap-6 md:grid-cols-2 ">
+          {SKILLS.map((skill) => (
+            <div key={skill.title} className="card card-hover p-4">
+              <div className="text-xs uppercase tracking-widest text-muted">
+                {skill.title}
+              </div>
+              <div className="text-md font-semibold ">
+                {skill.skills.join(", ")}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-0 md:mt-12">
+          <div className="text-xs font-bold text-muted-foreground uppercase my-4">
+            Also Familiar With
+          </div>
+          <div className="mt-2 flex flex-wrap gap-2 text-sm font-medium text-muted-foreground">
+            {FAMILIAR_SKILLS.map((skill) => (
+              <Button
+                variant="outline"
+                size="xs"
+                className=" px-4 py-2 rounded-full border-primary"
+                key={skill}
+              >
+                {skill}
+              </Button>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

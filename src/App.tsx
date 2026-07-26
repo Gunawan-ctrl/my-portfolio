@@ -2,6 +2,7 @@ import Navbar from "@/components/layout/Navbar";
 import { Hero } from "@/components/section/HeroSection";
 import { SkillsSection } from "@/components/section/SkillSection";
 import { AboutSection } from "@/components/section/AboutSection";
+import { ServicesSection } from "@/components/section/ServicesSection";
 import "./App.css";
 
 function App() {
@@ -12,6 +13,7 @@ function App() {
         <Hero />
         <AboutSection />
         <SkillsSection />
+        <ServicesSection />
       </div>
     </>
   );

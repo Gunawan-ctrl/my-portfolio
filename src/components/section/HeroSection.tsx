@@ -4,10 +4,7 @@ import { HERO_STATS } from "@/data/hero-stats";
 
 export function Hero() {
   return (
-    <section
-      id="home"
-      className="section min-h-screen flex items-center overflow-hidden"
-    >
+    <section id="home" className="section flex items-center overflow-hidden">
       <div className="container-page">
         <div className="grid items-center gap-8 lg:grid-cols-2">
           {/* Left */}
