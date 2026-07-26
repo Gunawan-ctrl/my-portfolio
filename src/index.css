@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/inter";
@@ -55,7 +55,7 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
+  --primary: #2cc9f1;
   --primary-foreground: oklch(0.205 0 0);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
@@ -125,5 +125,333 @@
   }
   html {
     @apply font-sans;
+  }
+} */
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --text-display: clamp(3rem, 8vw, 5rem);
+  --text-heading: clamp(2rem, 5vw, 3rem);
+  --text-title: clamp(1.25rem, 3vw, 1.5rem);
+  --text-body: clamp(1rem, 2vw, 1.125rem);
+  --text-small: clamp(0.875rem, 1vw, 0.95rem);
+  /* ==========================
+   * Font
+   * ========================== */
+  --font-sans: "Inter Variable", sans-serif;
+  --font-heading: var(--font-sans);
+
+  /* ==========================
+   * Radius
+   * ========================== */
+  --radius-xs: calc(var(--radius) * 0.4);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --radius-full: 9999px;
+
+  /* ==========================
+   * Semantic Colors
+   * ========================== */
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-foreground: var(--foreground);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+
+  /* ==========================
+   * shadcn
+   * ========================== */
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+
+  /* ==========================
+   * Layout
+   * ========================== */
+
+  --spacing-section: 7rem;
+  --spacing-container: 80rem;
+  --spacing-card: 1.5rem;
+  --spacing-content: 2rem;
+  --spacing-button-x: 1.5rem;
+  --spacing-button-y: 0.75rem;
+
+  /* ==========================
+   * Typography
+   * ========================== */
+
+  --text-hero: clamp(3rem, 6vw, 4.5rem);
+  --text-section: clamp(2rem, 4vw, 3rem);
+  --text-title: 1.5rem;
+  --text-body: 1rem;
+  --text-caption: 0.875rem;
+}
+
+:root {
+  --radius: 1rem;
+
+  /* ==========================
+   * Background
+   * ========================== */
+
+  --background: #050a0f;
+  --surface: #0c121b;
+  --surface-hover: #111827;
+
+  /* ==========================
+   * Brand
+   * ========================== */
+
+  --primary: #2cc9f1;
+  --primary-hover: #17b6e5;
+
+  /* ==========================
+   * Typography
+   * ========================== */
+
+  --foreground: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* ==========================
+   * Border
+   * ========================== */
+
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.12);
+  --ring: rgb(44 201 241 / 0.3);
+
+  /* ==========================
+   * Status
+   * ========================== */
+
+  --primary: #2cc9f1;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* ==========================
+   * Card
+   * ========================== */
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+
+  --secondary: #101827;
+  --secondary-foreground: var(--foreground);
+
+  --muted: #17202b;
+  --muted-foreground: var(--text-secondary);
+
+  --accent: #132330;
+  --accent-foreground: var(--foreground);
+
+  --destructive: var(--danger);
+
+  /* ==========================
+   * Shadow
+   * ========================== */
+
+  --shadow-card: 0 10px 35px rgb(0 0 0 / 0.35);
+
+  --shadow-primary: 0 0 50px rgb(44 201 241 / 0.25);
+
+  --shadow-button: 0 10px 30px rgb(44 201 241 / 0.35);
+}
+
+.dark {
+  --background: #050a0f;
+  --surface: #0c121b;
+  --surface-hover: #111827;
+
+  --primary: #2cc9f1;
+  --primary-hover: #17b6e5;
+
+  --foreground: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border: rgb(255 255 255 / 0.08);
+  --input: rgb(255 255 255 / 0.12);
+  --ring: rgb(44 201 241 / 0.3);
+
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+
+  --secondary: #101827;
+  --secondary-foreground: var(--foreground);
+
+  --muted: #17202b;
+  --muted-foreground: var(--text-secondary);
+
+  --accent: #132330;
+  --accent-foreground: var(--foreground);
+
+  --destructive: var(--danger);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  ::selection {
+    background: var(--primary);
+    color: white;
+  }
+}
+
+@layer utilities {
+  /* ==========================
+   * Layout
+   * ========================== */
+
+  .container-page {
+    @apply mx-auto w-full max-w-screen-2xl;
+  }
+
+  /* .section {
+    @apply;
+  } */
+
+  .section-sm {
+    @apply py-16;
+  }
+
+  /* ==========================
+   * Card
+   * ========================== */
+
+  .card {
+    @apply rounded-lg border border-border bg-surface;
+    box-shadow: var(--shadow-card);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:bg-surface-hover hover:-translate-y-1;
+  }
+
+  /* ==========================
+   * Button
+   * ========================== */
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 font-medium text-black transition-all duration-300 hover:scale-105;
+    box-shadow: var(--shadow-button);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border border-border bg-transparent px-6 py-3 text-white transition-all duration-300 hover:bg-surface;
+  }
+
+  /* ==========================
+   * Badge
+   * ========================== */
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-border bg-surface px-3 py-1 text-xs;
+  }
+
+  .badge-success {
+    @apply bg-green-500/10 text-green-400 border-green-500/20;
+  }
+
+  /* ==========================
+   * Text
+   * ========================== */
+
+  .text-gradient {
+    background: linear-gradient(90deg, white, var(--primary));
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-secondary {
+    color: var(--text-secondary);
+  }
+
+  .text-muted {
+    color: var(--text-muted);
+  }
+
+  /* ==========================
+   * Effects
+   * ========================== */
+
+  .glow {
+    box-shadow: var(--shadow-primary);
+  }
+
+  .glass {
+    backdrop-filter: blur(20px);
+    background: rgb(255 255 255 / 0.04);
+  }
+
+  /* ==========================
+   * Grid
+   * ========================== */
+
+  .grid-auto-fit {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   }
 }

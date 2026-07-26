@@ -10,7 +10,7 @@ export default function Navbar() {
   ];
   return (
     <nav className="border-b border-border bg-background/95 backdrop-blur sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto h-16 flex items-center justify-between">
+      <div className="max-w-screen-2xl mx-auto h-16 flex items-center justify-between">
         <a href="#" className="text-xl font-bold tracking-tight uppercase">
           Gunawan
         </a>
@@ -27,10 +27,7 @@ export default function Navbar() {
               </a>
             ))}
           </div>
-          <Button
-            size="sm"
-            className="rounded-full border-2 bg-foreground text-white border-grey-500 hover:text-background"
-          >
+          <Button variant="default" size="xs">
             Hire Me
           </Button>
         </div>
