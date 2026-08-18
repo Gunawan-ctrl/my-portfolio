@@ -2,7 +2,8 @@ import { Button } from "@/components/ui/button";
 
 export default function Navbar() {
   const links = [
-    { name: "About", href: "#" },
+    { name: "Home", href: "#" },
+    { name: "About", href: "#about" },
     { name: "Skills", href: "#skills" },
     { name: "Services", href: "#services" },
     { name: "Projects", href: "#projects" },
